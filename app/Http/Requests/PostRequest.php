@@ -25,7 +25,7 @@ class PostRequest extends FormRequest
     {
         return [
             'title' => 'required|max:40',
-            'content' => 'required:max200'
+            'content' => 'required|max:200'
         ];
     }
 }
